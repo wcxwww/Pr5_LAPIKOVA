@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Чтение файла из внешнего хранилища"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#9C27B0"
+        android:textColor="@android:color/white" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Файл: example.txt в папке Documents"
+        android:padding="10dp"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/btnReadInSecondActivity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Прочитать файл"
+        android:layout_marginTop="10dp" />
+
+    <TextView
+        android:id="@+id/tvReadContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="200dp"
+        android:padding="16dp"
+        android:background="#F3E5F5"
+        android:layout_marginTop="20dp"
+        android:text="Нажмите кнопку для чтения файла" />
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Назад"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#757575" />
+
+</LinearLayout>

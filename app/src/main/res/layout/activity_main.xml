@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. SharedPreferences - Сохранение имени пользователя"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="#2196F3"
+            android:padding="10dp"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/editUsername"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введите имя пользователя"
+            android:inputType="textPersonName" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSaveUsername"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Сохранить имя"
+                android:layout_marginEnd="5dp" />
+
+            <Button
+                android:id="@+id/btnLoadUsername"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Загрузить имя"
+                android:layout_marginStart="5dp" />
+
+            <Button
+                android:id="@+id/btnDeleteUsername"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Удалить имя"
+                android:layout_marginStart="5dp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvDisplayUsername"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Сохраненное имя: (нет)"
+            android:padding="10dp"
+            android:background="#E3F2FD"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="20dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#999999"
+            android:layout_marginVertical="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Внутреннее хранилище - Работа с файлами"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="#4CAF50"
+            android:padding="10dp"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/editFileName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Имя файла (например: myfile.txt)"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/editFileContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Содержимое файла"
+            android:inputType="textMultiLine"
+            android:minLines="3" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="4">
+
+            <Button
+                android:id="@+id/btnCreateFile"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Создать"
+                android:layout_marginEnd="3dp" />
+
+            <Button
+                android:id="@+id/btnAppendFile"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Дописать"
+                android:layout_marginEnd="3dp"
+                android:backgroundTint="#FF9800" />
+
+            <Button
+                android:id="@+id/btnReadFile"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Прочитать"
+                android:layout_marginEnd="3dp" />
+
+            <Button
+                android:id="@+id/btnDeleteFile"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Удалить"
+                android:backgroundTint="#F44336" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvFileContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Содержимое файла: (пока не прочитано)"
+            android:padding="10dp"
+            android:background="#E8F5E9"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="20dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#999999"
+            android:layout_marginVertical="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Внешнее хранилище - Запись/Чтение файла"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="#9C27B0"
+            android:padding="10dp"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/editExternalContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Содержимое для внешнего файла"
+            android:inputType="textMultiLine"
+            android:minLines="2" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnWriteExternal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Записать во внешнее хранилище"
+                android:layout_marginEnd="5dp" />
+
+            <Button
+                android:id="@+id/btnReadExternal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Прочитать из внешнего"
+                android:layout_marginStart="5dp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnOpenReaderActivity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Открыть другую активность для чтения файла"
+            android:backgroundTint="#3F51B5"
+            android:layout_marginTop="5dp" />
+
+        <TextView
+            android:id="@+id/tvExternalContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Содержимое внешнего файла: (не прочитано)"
+            android:padding="10dp"
+            android:background="#EDE7F6"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="20dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#999999"
+            android:layout_marginVertical="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. База данных SQLite - Контакты"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="#FF5722"
+            android:padding="10dp"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/editContactName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Имя контакта" />
+
+        <EditText
+            android:id="@+id/editContactPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Номер телефона"
+            android:inputType="phone" />
+
+        <EditText
+            android:id="@+id/editContactEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:inputType="textEmailAddress" />
+
+        <EditText
+            android:id="@+id/editContactAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Адрес" />
+
+        <EditText
+            android:id="@+id/editContactAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Возраст"
+            android:inputType="number" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="5">
+
+            <Button
+                android:id="@+id/btnAddContact"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Добавить"
+                android:backgroundTint="#4CAF50"
+                android:layout_marginEnd="2dp" />
+
+            <Button
+                android:id="@+id/btnSearchContact"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Поиск"
+                android:backgroundTint="#2196F3"
+                android:layout_marginEnd="2dp" />
+
+            <Button
+                android:id="@+id/btnUpdateContact"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Обновить"
+                android:backgroundTint="#FF9800"
+                android:layout_marginEnd="2dp" />
+
+            <Button
+                android:id="@+id/btnDeleteContact"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Удалить"
+                android:backgroundTint="#F44336"
+                android:layout_marginEnd="2dp" />
+
+            <Button
+                android:id="@+id/btnShowAllContacts"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Все"
+                android:backgroundTint="#9C27B0" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvContactResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Результат работы с БД:"
+            android:padding="10dp"
+            android:background="#FBE9E7"
+            android:layout_marginTop="5dp"
+            android:minHeight="100dp" />
+
+    </LinearLayout>
+</ScrollView>
